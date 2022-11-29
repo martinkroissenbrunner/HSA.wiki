@@ -33,6 +33,17 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 
 ## Kontakte, externe Akteure
 
+### Steiermärkisches Landesarchiv, Graz
+Bereitstellung und Digitalisierung der Tagebücher				
+
+### Steirische Landesbibliothek, Graz
+Bereitstellung und Digitalisierung der Tagebücher, Fachspezialist:innen		
+
+### Universalmuseum Joanneum, Graz
+Zusammenarbeit mit Fachspezialist:innen
+	
+### Universität Graz, Universitätsbibliothek						
+Digitalisierung der Tagebücher, Entschlüsselungssoftware	
 
 
 ## Wissenschaftlicher Mehrwert/Zielgruppen
