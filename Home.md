@@ -19,4 +19,4 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 | Gödl             | Helene      |   f  | BA
 | Kroissenbrunner  | Martin      |   m  | BEd
 | Burgstaller      | Christina   |   f  | BA
-| Bananas          | **1.89**    |  m/f | - 
+| studentische:r Mitarbeiter:in  |  m/f | - 
