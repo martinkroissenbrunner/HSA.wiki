@@ -11,3 +11,12 @@ Um hierfür mögliche Erklärungen zu finden, soll ein Korpus von 100 ausgewähl
 ## Projektziele
 
 Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmungen und Rechtfertigungen der historischen Bevölkerung von Graz im Hinblick auf die nationalsozialistische Ideologie stehen. Die Ergebnisse sollen Selbstreflexion in der Leserschaft auslösen. Die eigenen Tendenzen dazu, Weltansichten und Theorien absolute Gültigkeit beizumessen, sollen bewusst gemacht und einer ethischen Evaluierung unterzogen werden, um in weiterer Folge das eigene Handeln kritisch hinterfragen zu können. Damit soll nicht nur die mitteleuropäische Erinnerungskultur gepflegt und die Bewahrung von privaten Gegenständen ermutigt, sondern auch das eigentliche übergeordnete Ziel erreicht werden: totalitäre Tendenzen in der Gegenwart auf einem intellektuellen Weg verhindern, statt auf militärischem zu bekämpfen. Um Karl Popper zu zitieren: “Lasst Theorien sterben, nicht Menschen!”
+
+## Projektorganisation
+
+| Nachname         | Vorname     |  m/f | # Abschluss |
+|------------------|-------------|------|-------------|
+| Gödl             | Helene      |   f  | BA
+| Kroissenbrunner  | Martin      |   m  | BEd
+| Burgstaller      | Christina   |   f  | BA
+| Bananas          | **1.89**    |  m/f | - 
