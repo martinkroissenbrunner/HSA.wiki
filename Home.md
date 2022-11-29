@@ -20,3 +20,17 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 | Kroissenbrunner                | Martin      |   m  | BEd       | Recherche der NS-Geschichte, Data Scientist, Interpretation der Distant Reading-Ergebnisse|
 | Burgstaller                    | Christina   |   f  | BA        | Data Curation, Webentwicklung                         |
 | studentische:r Mitarbeiter:in  | -           |  m/f | -         | Transkription, Annotation                             | 
+
+
+
+## Situationsanalyse/IST-Zustand
+
+
+## Definition der Rollen des Projektteams
+
+
+## Kontakte, externe Akteure
+
+
+## Wissenschaftlicher Mehrwert/Zielgruppen
+
