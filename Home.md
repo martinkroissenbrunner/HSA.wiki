@@ -30,6 +30,7 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 
 ## Definition der Rollen des Projektteams
 
+Das HSA Projekt bietet einen Raum zur interdisziplinären Zusammenarbeit, indem es Kriegsgeschichtsforschung mit dem Alltagsleben der damaligen Bevölkerung vereint und die heutige Zivilbevölkerung durch die Abgabe von Tagebüchern aus Hinterlassenschaften einbindet. Durch die Verknüpfung von Vergangenheit, Gegenwart und Zukunft entsteht auch eine enge Zusammenarbeit mit mehreren ortsansässigen Institutionen. Das Institut für Informationsmodellierung der Universität Graz ist als Hauptstandort des Forschungsprojektes ausgewiesen und wird von vier weiteren Einrichtungen unterstützt. Ein Postdoc und zwei Doktorand:innen bilden das Kernteam des Projekts, wobei noch ein:e studentische:r Mitarbeiter:in hinzugezogen wird. Das Steiermärkische Landesarchiv, sowie die Steirische Landesbibliothek stellen Tagebücher aus ihrem Bestand zur Verfügung und digitalisieren sie. Zusätzlich bietet es sich an, mit Fachspezialist:innen aus der Bibliothek und dem Universalmuseum Joanneum zusammenzuarbeiten. Die Universitätsbibliothek der Universität Graz übernimmt die Digitalisierung von den gespendeten Tagebüchern, die in ihren Bestand übergehen und stellt eine Software zur Entschlüsselung kryptografischer Textstellen zur Verfügung.
 
 ## Kontakte, externe Akteure
 
