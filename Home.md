@@ -14,9 +14,9 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 
 ## Projektorganisation
 
-| Nachname         | Vorname     |  m/f | Abschluss |
-|------------------|-------------|------|-----------|
-| Gödl             | Helene      |   f  | BA
-| Kroissenbrunner  | Martin      |   m  | BEd
-| Burgstaller      | Christina   |   f  | BA
-| studentische:r Mitarbeiter:in  |  m/f | - 
+| Nachname                       | Vorname     |  m/f | Abschluss |
+|--------------------------------|-------------|------|-----------|
+| Gödl                           | Helene      |   f  | BA
+| Kroissenbrunner                | Martin      |   m  | BEd
+| Burgstaller                    | Christina   |   f  | BA
+| studentische:r Mitarbeiter:in  | -           |  m/f | - 
