@@ -34,5 +34,10 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 ## Kontakte, externe Akteure
 
 
+
 ## Wissenschaftlicher Mehrwert/Zielgruppen
+
+Die innovative Komponente dieses Projektes liegt zum einen in der Anwendung des Distant Reading als Forschungsmethode und Werkzeug in den Digitalen Geisteswissenschaften. Der Einsatz dieses Werkzeuges dient auch dazu, Distant Reading als Methode zu fördern und dessen Einsatzmöglichkeiten aufzuzeigen. Des Weiteren entsteht durch das Projekt eine strukturierte Digitale Edition sowie ein Datensatz an digitalisierten Tagebucheinträgen, welche Museen und Forschungsstätten zugänglich gemacht und zur weiteren Verwendung bereitgestellt werden. Dieses Vorgehen ermöglicht die Sichtung und Verarbeitung eines großen Konvoluts an Material. Zusätzlich sichert die digitale Erfassung der Tagebücher sie als wichtige Zeitdokumente ab und erhält sie für zukünftige Generationen. Dies gewinnt zunehmend an Wichtigkeit, da die Zahl an lebenden Zeitzeugen des Nationalsozialismus stetig abnimmt. Das Projekt leistet auf diese Weise auch einen wichtigen Beitrag zur Erinnerungskultur.  Ein weiterer wichtiger Aspekt des Projektes ist die Einbindung der Allgemeinbevölkerung in die Forschung durch einen Open Call, mithilfe dessen zur Einreichung weiterer Tagebücher aufgerufen werden soll. Durch die Beforschung von Tagebüchern aus einem Querschnitt der Gesamtbevölkerung siedelt sich das Projekt im Forschungsschwerpunkt der Alltagsgeschichte/Mikrogeschichte an und fördert so das Einbeziehen von  Perspektiven abseits der Machthaber der damaligen Zeit.  
+Die Sichtbarmachung von Einstellungen der Zivilbevölkerung soll zudem einen Aktualitätsbezug herstellen, indem sie das Bewusstsein dafür schärft, wie totalitäre Ideologien sich in einer Gesellschaft etablieren können. Durch die Beleuchtung der Denkweisen der Bevölkerung im Nationalsozialismus soll deutlich gemacht werden, dass die Verantwortung, extremistisches Gedankengut zu enttarnen und zu vermeiden, auch der Zivilbevölkerung auferlegt wird. 
+
 
