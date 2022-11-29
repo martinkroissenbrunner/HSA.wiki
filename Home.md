@@ -26,7 +26,7 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 
 
 ## Situationsanalyse/IST-Zustand
-
+-
 
 ## Definition der Rollen des Projektteams
 
