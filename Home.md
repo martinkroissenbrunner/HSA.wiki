@@ -14,9 +14,10 @@ Am Ende der Bemühungen soll eine Bestandsaufnahme bezüglich Meinungen, Stimmun
 
 ## Projektorganisation
 
-| Nachname                       | Vorname     |  m/f | Abschluss |
-|--------------------------------|-------------|------|-----------|
-| Gödl                           | Helene      |   f  | BA
-| Kroissenbrunner                | Martin      |   m  | BEd
-| Burgstaller                    | Christina   |   f  | BA
-| studentische:r Mitarbeiter:in  | -           |  m/f | - 
+| Nachname                       | Vorname     |  m/f | Abschluss | Rolle
+|--------------------------------|-------------|------|-----------|-------------------------------------------------------|
+| Gödl                           | Helene      |   f  | BA        | Projektleiterin, Koordination der digitalen Forschung |
+| Kroissenbrunner                | Martin      |   m  | BEd       | Recherche der NS-Geschichte, Data Scientist, Interpretation
+der Distant Reading-Ergebnisse |
+| Burgstaller                    | Christina   |   f  | BA        | Data Curation, Webentwicklung                         |
+| studentische:r Mitarbeiter:in  | -           |  m/f | -         | Transkription, Annotation                             | 
