@@ -1,3 +1,6 @@
+<details>
+<summary>
+
 ## Projektziele
 
 </summary>
