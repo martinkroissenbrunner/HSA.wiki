@@ -35,10 +35,10 @@ Das HSA Projekt bietet einen Raum zur interdisziplinären Zusammenarbeit, indem 
 ## Kontakte, externe Akteure
 
 #### Steiermärkisches Landesarchiv, Graz
-Bereitstellung und Digitalisierung der Tagebücher				
+*Bereitstellung und Digitalisierung der Tagebücher*				
 
 #### Steirische Landesbibliothek, Graz
-Bereitstellung und Digitalisierung der Tagebücher, Fachspezialist:innen		
+_Bereitstellung und Digitalisierung der Tagebücher, Fachspezialist:innen_
 
 #### Universalmuseum Joanneum, Graz
 Zusammenarbeit mit Fachspezialist:innen
