@@ -1,5 +1,0 @@
-## Literatur
-
-## Abkürzungen
-
-## Glossar
