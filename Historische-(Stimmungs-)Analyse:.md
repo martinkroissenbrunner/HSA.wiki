@@ -1,4 +1,4 @@
-# **Distant Reading von Grazer Tagebüchern im Nationalsozialismus**
+## **Distant Reading von Grazer Tagebüchern im Nationalsozialismus**
 
 ***
 
