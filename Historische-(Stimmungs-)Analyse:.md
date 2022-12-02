@@ -1,4 +1,4 @@
-# **Historische (Stimmungs-)Analyse: Distant Reading von Grazer Tagebüchern im Nationalsozialismus**
+# **Distant Reading von Grazer Tagebüchern im Nationalsozialismus**
 
 ***
 
